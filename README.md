@@ -6,19 +6,8 @@ The current demo runs on a laptop and opens in a phone browser over HTTPS. The p
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    A[Phone camera] --> B[MediaPipe Lite in browser worker]
-    B --> C[Local skeleton overlay]
-    B -->|Joint coordinates over WebSocket| D[Streamlit session processor]
-    D --> E[Repetition segmentation and features]
-    E --> F[FastAPI on laptop]
-    F --> G[Front depth Random Forest]
-    F --> H[Side hips chest and depth Random Forests]
-    G --> I[Per repetition report after Stop]
-    H --> I
-    I --> J[Phone browser]
-```
+<img width="1050" height="390" alt="image" src="https://github.com/user-attachments/assets/c0f80299-a45f-4d69-934d-1fec5b9b02ed" />
+
 
 Browser tracking has a server-side fallback. In fallback mode, frames are sent to the laptop and tracking may have higher latency. The side-view live count uses the older teammate phase classifier. Final side assessment resegments the stored landmarks after Stop and may produce a different count.
 

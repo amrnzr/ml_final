@@ -1,0 +1,4 @@
+train_clips,train_people,full_depth,shallow_depth,fixed_test_clips,fixed_test_people,manual_test_reps,manual_test_people,fixed_clip_test_macro_f1,fixed_clip_test_balanced_accuracy,manual_reps_macro_f1,manual_reps_balanced_accuracy,run_id
+93,93,31,62,40,40,14,4,0.797979797979798,0.8,1.0,1.0,1921409727964c12abc980ac67b942c8
+250,103,125,125,40,40,14,4,0.8,0.8,1.0,1.0,1ef04a24bee94645b1332efd0e25df0d
+500,105,250,250,40,40,14,4,0.8,0.8,1.0,1.0,d90fa32a69ae4c859b25d5f9d6a3aa78
